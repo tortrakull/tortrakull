@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 90" width="1000" height="90" role="img" aria-label="Footer" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+<rect width="1000" height="90" rx="12" fill="#0b0f14"/>
+<rect x="0.5" y="0.5" width="999" height="89" rx="12" fill="none" stroke="#1a2535"/>
+<text x="48" y="38" font-size="24" fill="#e6edf3"><tspan fill="#22d3ee">&gt;</tspan><tspan dx="12">thanks for visiting</tspan></text>
+<rect x="354" y="18" width="12" height="22" fill="#22d3ee"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<path d="M0 58 H640 l10 0 l8 -28 l12 50 l10 -22 l8 0 H1000" fill="none" stroke="#1a2535" stroke-width="2"/>
+<path d="M0 58 H640 l10 0 l8 -28 l12 50 l10 -22 l8 0 H1000" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="120 1280" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="1400" to="0" dur="4s" repeatCount="indefinite"/></path>
+</svg>
