@@ -4,7 +4,7 @@
   · the monitor in lab-scene.svg types out the LAB LOG; edit the LAB dict in scripts/build_lab.py, then run:
         python scripts/build_pitch.py && python scripts/build_lab.py
   · achievements: edit LAB["achievements"] in scripts/build_lab.py (status tag, 3 title lines, link); keep tags honest (PUBLISHED / UNDER REVIEW / DEPLOYED)
-  · contact buttons: email link uses mootae.work@gmail.com; more buttons -> add to LAB["contacts"] + one <a><img></a> line
+  · contact buttons: GitHub / ORCID / Zenodo only (email removed on purpose, keep it private); more buttons -> add to LAB["contacts"] + one <a><img></a> line
 -->
 
 <div align="center">
@@ -22,10 +22,9 @@
 
 <img src="assets_pitch/lab-comms.svg" alt="Comms: find me here" width="100%">
 
-<a href="https://github.com/tortrakull"><img src="assets_pitch/lab-btn-github.svg" alt="GitHub: tortrakull" width="24%"></a>
-<a href="mailto:mootae.work@gmail.com"><img src="assets_pitch/lab-btn-email.svg" alt="Email me" width="24%"></a>
-<a href="https://orcid.org/0009-0009-7632-6481"><img src="assets_pitch/lab-btn-orcid.svg" alt="ORCID iD 0009-0009-7632-6481" width="24%"></a>
-<a href="https://doi.org/10.5281/zenodo.21308938"><img src="assets_pitch/lab-btn-zenodo.svg" alt="Zenodo: open data and code for my VLA study" width="24%"></a>
+<a href="https://github.com/tortrakull"><img src="assets_pitch/lab-btn-github.svg" alt="GitHub: tortrakull" width="32%"></a>
+<a href="https://orcid.org/0009-0009-7632-6481"><img src="assets_pitch/lab-btn-orcid.svg" alt="ORCID iD 0009-0009-7632-6481" width="32%"></a>
+<a href="https://doi.org/10.5281/zenodo.21308938"><img src="assets_pitch/lab-btn-zenodo.svg" alt="Zenodo: open data and code for my VLA study" width="32%"></a>
 
 <img src="assets_pitch/lab-footer.svg" alt="Thanks for visiting the lab: a pig and a little robot walk past" width="100%">
 
